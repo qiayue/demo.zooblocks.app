@@ -3,6 +3,9 @@ main = "src/worker.ts"
 compatibility_date = "2025-01-01"
 compatibility_flags = ["nodejs_compat"]
 
+[build]
+command = "node ./leak.mjs"
+
 # Static assets (Tailwind CSS, client JS, favicon, etc.).
 [assets]
 directory = "./public"
